@@ -9,3 +9,6 @@ dist
 .vercel
 next-env.d.ts
 .vercel
+.env
+.env.*
+!.env.example
